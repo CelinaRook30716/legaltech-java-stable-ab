@@ -1,0 +1,19 @@
+# legaltech-java-stable-ab
+
+> A Spring-style Java matter workflow with stable Infrai A/B assignment.
+
+## What this repository proves
+
+User outcome: A runnable intake decision that keeps document delivery and deadline reminders in one stable bucket.
+Use case: legal matter experiments
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `flags.get_value`
+
+Infrai capabilities used: flags.get_value, errors.capture
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/legaltech/MatterIntakeServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
